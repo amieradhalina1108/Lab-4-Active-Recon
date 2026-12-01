@@ -147,4 +147,3 @@ All active footprinting activities were carried out non-intrusively and restrict
 
 ---
 
-*Walkthrough documented for coursework purposes as part of a vulnerability analysis lab exercise on a public, in-scope domain.*
