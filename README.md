@@ -7,6 +7,17 @@
 
 A non-intrusive active footprinting exercise against the public domain **vulnbank.org**, covering host discovery, DNS resolution, and service/version enumeration on ports 80 and 443, performed strictly within ethical scanning boundaries.
 
+## Introduction
+
+This lab report documents a non-intrusive active footprinting assessment performed against the public domain **vulnbank.org** as part of coursework exercises. The goal is to verify host reachability, inspect DNS resolution behavior, confirm local attacker network configuration, and identify active web services and response headers on ports `80/tcp` and `443/tcp` while staying strictly within ethical scanning boundaries.
+
+Key activities covered in this report include:
+
+- **Reachability & DNS Resolution:** Using `ping` and `nslookup` to verify connectivity and observe multiple IPv4/IPv6 records indicating edge proxy or CDN infrastructure.
+- **Attacker Host Verification:** Checking system time, interface addressing, and routing (`date`, `ip -br addr`, `ip route`) on Kali Linux prior to scanning.
+- **Service & Banner Enumeration:** Running targeted `nmap` (`-sV -Pn -p 80,443`) scans and `curl -I` header checks to identify active HTTP/HTTPS services and observe Cloudflare edge proxy behavior.
+- **Findings Analysis & Defensive Context:** Summarizing open ports, confidence levels, footprinting limitations behind a reverse proxy, and baseline web transport hardening practices.
+
 ---
 
 ## Table of Contents
